@@ -1,5 +1,7 @@
 # @lingwuxin/dsh-superagent-dingtalk
 
+**English** | [简体中文](README.zh-CN.md)
+
 A community DingTalk Stream Source plugin for dsh-superagent. It receives text messages sent to an enterprise internal robot, applies the host's Source and Policy flow, and sends concise Markdown replies to the originating group or direct conversation.
 
 > **Community, unofficial, and experimental.** This project is maintained by Lingwuxin. It is not an official DeepSeek Harness, DeepSeek, DingTalk, or Alibaba product, and it is not endorsed by those organizations. See [NOTICE.md](NOTICE.md).
