@@ -1,0 +1,4 @@
+# Installs the DingTalk Source alongside dsh-superagent.
+- insert:
+    - id: dsh-superagent-dingtalk
+      name: '@lingwuxin/dsh-superagent-dingtalk'
